@@ -1,0 +1,14 @@
+class AvarageMarks {
+public static void main(string[] args) {
+String name = "Sam";
+int marksInMaths = 94;
+int marksInPhysics = 95;
+int marksInChemistry = 96;
+
+int maximumMarks = 300;
+
+int totalMarksObtained = marksInMaths + marksInPhysics + marksInChemistry;
+double averageMarksInPCM = (totalMarksObtained*100.0)/maximumMarks;
+System.out.println(name + "average marks in PCM is" + averageMarksInPCM );
+}
+}
